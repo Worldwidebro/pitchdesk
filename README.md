@@ -6,6 +6,10 @@
 
 Pitch Kit combines the best open-source presentation tools into a single, cohesive system for building demo experiences that actually close deals.
 
+## Interactive PitchDesk
+
+Open `/interactive` for a synthetic interactive deck with audience selection, slide navigation and a revenue scenario calculator. See [implementation roadmap](docs/INTERACTIVE-PITCHDESK.md) for tools, skills, integrations and release gates.
+
 ## 🎯 What This Is
 
 Most people think: presentation = slides. The real answer is:
