@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "status": "proposed",
+  "provider": "pitchdesk",
+  "githubRepositoryId": 1212661302,
+  "consumers": [
+    {
+      "repo": "ClientPortal",
+      "modules": [
+        "CLP-007",
+        "CLP-011",
+        "CLP-012",
+        "CLP-016",
+        "CLP-035"
+      ],
+      "authority": "client service experience"
+    },
+    {
+      "repo": "PartnerPortal",
+      "modules": [
+        "MOD-003",
+        "MOD-004",
+        "MOD-006",
+        "MOD-008",
+        "MOD-011"
+      ],
+      "authority": "partner experience"
+    }
+  ],
+  "upstream": [
+    "clients",
+    "partnership-network-management",
+    "SSOT",
+    "IDCrosslink",
+    "VentureRegistry",
+    "worldwidebrocrm"
+  ],
+  "downstream": [
+    "VEX",
+    "TaskEngine",
+    "ScheduleOS",
+    "Offhand"
+  ],
+  "controls": [
+    "Worldwideshield",
+    "connections",
+    "maps"
+  ],
+  "externalActions": false,
+  "canonicalIds": "unresolved"
+}

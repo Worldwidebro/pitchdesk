@@ -46,6 +46,7 @@ export const DEMO_MODULES: DemoModule[] = [
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Presentations", href: "/presentations" },
+  { label: "Interactive Deck", href: "/interactive" },
   { label: "Scrollytelling", href: "/showcase" },
   { label: "Sandbox", href: "/sandbox" },
   { label: "Dashboard", href: "/dashboard" },
