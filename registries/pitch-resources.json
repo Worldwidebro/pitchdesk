@@ -1,0 +1,46 @@
+{
+  "storytelling": [
+    "https://ted.com",
+    "https://ycombinator.com/library",
+    "https://sequoiacap.com",
+    "https://duarte.com",
+    "https://pitch.com",
+    "https://storydoc.com",
+    "https://gamma.app",
+    "https://genially.com",
+    "https://prezi.com",
+    "https://canva.com",
+    "https://figma.com",
+    "https://supademo.com"
+  ],
+  "technology": [
+    "https://sli.dev",
+    "https://revealjs.com",
+    "https://marp.app",
+    "https://github.com/gitbrent/PptxGenJS",
+    "https://gsap.com",
+    "https://motion.dev",
+    "https://threejs.org",
+    "https://reactflow.dev",
+    "https://echarts.apache.org",
+    "https://recharts.org",
+    "https://remotion.dev",
+    "https://excalidraw.com",
+    "https://playwright.dev",
+    "https://posthog.com"
+  ],
+  "research": [
+    "https://bls.gov",
+    "https://census.gov",
+    "https://onetonline.org",
+    "https://sec.gov/edgar/search/",
+    "https://sam.gov",
+    "https://usaspending.gov",
+    "https://grants.gov",
+    "https://sba.gov",
+    "https://fred.stlouisfed.org",
+    "https://bea.gov",
+    "https://linkedin.com",
+    "https://crunchbase.com"
+  ]
+}

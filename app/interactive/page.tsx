@@ -12,6 +12,7 @@ export default function InteractiveDeck(){
  return <main className="mx-auto max-w-5xl px-6 pb-16 pt-28">
  <p className="text-sm text-zinc-400">PitchDesk / Synthetic demonstration</p>
  <h1 className="mb-6 text-4xl font-bold">Interactive pitch deck</h1>
+ <a className="inline-block mb-5 underline" href="/interactive/staffing">Compare staffing options →</a>
  <label className="block mb-4">Audience <select className="ml-2 rounded bg-zinc-800 p-2 text-white" value={audience} onChange={e=>setAudience(e.target.value)}>{audiences.map(a=><option key={a}>{a}</option>)}</select></label>
  <nav aria-label="Deck sections" className="flex flex-wrap gap-2 mb-6">{sections.map((s,i)=><button key={s} aria-current={i===index?"step":undefined} className={i===index?"rounded bg-violet-700 p-2 text-white":"rounded border border-zinc-600 p-2"} onClick={()=>setIndex(i)}>{s}</button>)}</nav>
  <section aria-live="polite" className="rounded-2xl border border-zinc-700 p-8 min-h-[320px]">
