@@ -1,0 +1,12 @@
+{
+  "id": "EC-118",
+  "name": "Baddies Boutique",
+  "source": "IDCrosslink-2026-12-21.json",
+  "identity": "unconfirmed",
+  "audience": "Retail merchandising lead",
+  "problem": "Which items lose buyers between discovery and checkout?",
+  "offer": "Walk through a small curated collection and measure checkout completion.",
+  "proof": [],
+  "ask": "Agree on a sample assortment and review conversion metrics.",
+  "feedback": []
+}

@@ -3,10 +3,10 @@
   "name": "HealthRoute Courier",
   "source": "priority.json",
   "identity": "unconfirmed",
-  "audience": "",
-  "problem": "",
-  "offer": "",
+  "audience": "Lab logistics manager",
+  "problem": "Where do pickup delays or custody gaps occur?",
+  "offer": "Scope a single courier route with handoff records and exception escalation.",
   "proof": [],
-  "ask": "",
+  "ask": "Confirm route windows and review handling requirements before a trial.",
   "feedback": []
 }

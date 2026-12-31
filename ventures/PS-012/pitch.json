@@ -1,0 +1,12 @@
+{
+  "id": "PS-012",
+  "name": "WorldwideInsurance",
+  "source": "IDCrosslink-2026-12-21.json",
+  "identity": "unconfirmed",
+  "audience": "Business owner",
+  "problem": "Which renewal information is difficult to assemble?",
+  "offer": "Map an intake and referral process for review by an authorized insurance professional.",
+  "proof": [],
+  "ask": "Confirm licensing scope and review a synthetic intake.",
+  "feedback": []
+}
