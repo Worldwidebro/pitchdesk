@@ -15,6 +15,6 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      - run: npx tsx --test tests/*.test.ts
+      - run: node --import tsx --test tests/*.test.ts tests/*.test.mjs
       - run: npm run lint
       - run: npm run build

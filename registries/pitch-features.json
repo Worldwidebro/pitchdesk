@@ -1,0 +1,502 @@
+[
+  {
+    "id": "001",
+    "feature": "Discovery",
+    "status": "needs_review"
+  },
+  {
+    "id": "002",
+    "feature": "Identity resolution",
+    "status": "needs_review"
+  },
+  {
+    "id": "003",
+    "feature": "VentureRegistry sync",
+    "status": "needs_review"
+  },
+  {
+    "id": "004",
+    "feature": "IDCrosslink sync",
+    "status": "needs_review"
+  },
+  {
+    "id": "005",
+    "feature": "Repository links",
+    "status": "needs_review"
+  },
+  {
+    "id": "006",
+    "feature": "Website links",
+    "status": "needs_review"
+  },
+  {
+    "id": "007",
+    "feature": "Lifecycle",
+    "status": "needs_review"
+  },
+  {
+    "id": "008",
+    "feature": "Service extraction",
+    "status": "needs_review"
+  },
+  {
+    "id": "009",
+    "feature": "Business model",
+    "status": "needs_review"
+  },
+  {
+    "id": "010",
+    "feature": "Relationships",
+    "status": "needs_review"
+  },
+  {
+    "id": "011",
+    "feature": "Audience selection",
+    "status": "needs_review"
+  },
+  {
+    "id": "012",
+    "feature": "Decision maker profiles",
+    "status": "needs_review"
+  },
+  {
+    "id": "013",
+    "feature": "Economic buyer",
+    "status": "needs_review"
+  },
+  {
+    "id": "014",
+    "feature": "Influence map",
+    "status": "needs_review"
+  },
+  {
+    "id": "015",
+    "feature": "Industry personalization",
+    "status": "needs_review"
+  },
+  {
+    "id": "016",
+    "feature": "Enterprise size",
+    "status": "needs_review"
+  },
+  {
+    "id": "017",
+    "feature": "Procurement discovery",
+    "status": "needs_review"
+  },
+  {
+    "id": "018",
+    "feature": "Pain points",
+    "status": "needs_review"
+  },
+  {
+    "id": "019",
+    "feature": "Objection prediction",
+    "status": "needs_review"
+  },
+  {
+    "id": "020",
+    "feature": "Buying stage",
+    "status": "needs_review"
+  },
+  {
+    "id": "021",
+    "feature": "Opening",
+    "status": "needs_review"
+  },
+  {
+    "id": "022",
+    "feature": "Emotional and rational appeal",
+    "status": "needs_review"
+  },
+  {
+    "id": "023",
+    "feature": "Problem impact",
+    "status": "needs_review"
+  },
+  {
+    "id": "024",
+    "feature": "Cost of inaction",
+    "status": "needs_review"
+  },
+  {
+    "id": "025",
+    "feature": "Before and after",
+    "status": "needs_review"
+  },
+  {
+    "id": "026",
+    "feature": "Credibility",
+    "status": "needs_review"
+  },
+  {
+    "id": "027",
+    "feature": "Social proof",
+    "status": "needs_review"
+  },
+  {
+    "id": "028",
+    "feature": "Value proposition",
+    "status": "needs_review"
+  },
+  {
+    "id": "029",
+    "feature": "Objections",
+    "status": "needs_review"
+  },
+  {
+    "id": "030",
+    "feature": "Closing",
+    "status": "needs_review"
+  },
+  {
+    "id": "031",
+    "feature": "Engagement options",
+    "status": "needs_review"
+  },
+  {
+    "id": "032",
+    "feature": "Comparison",
+    "status": "needs_review"
+  },
+  {
+    "id": "033",
+    "feature": "Base package",
+    "status": "needs_review"
+  },
+  {
+    "id": "034",
+    "feature": "Premium package",
+    "status": "needs_review"
+  },
+  {
+    "id": "035",
+    "feature": "Partnership",
+    "status": "needs_review"
+  },
+  {
+    "id": "036",
+    "feature": "Deliverables",
+    "status": "needs_review"
+  },
+  {
+    "id": "037",
+    "feature": "Responsibilities",
+    "status": "needs_review"
+  },
+  {
+    "id": "038",
+    "feature": "Requirements",
+    "status": "needs_review"
+  },
+  {
+    "id": "039",
+    "feature": "Exclusions",
+    "status": "needs_review"
+  },
+  {
+    "id": "040",
+    "feature": "Pilot expansion",
+    "status": "needs_review"
+  },
+  {
+    "id": "041",
+    "feature": "Market prices",
+    "status": "needs_review"
+  },
+  {
+    "id": "042",
+    "feature": "Competitor prices",
+    "status": "needs_review"
+  },
+  {
+    "id": "043",
+    "feature": "Pricing calculator",
+    "status": "needs_review"
+  },
+  {
+    "id": "044",
+    "feature": "ROI",
+    "status": "needs_review"
+  },
+  {
+    "id": "045",
+    "feature": "Total cost",
+    "status": "needs_review"
+  },
+  {
+    "id": "046",
+    "feature": "Profit and margin",
+    "status": "needs_review"
+  },
+  {
+    "id": "047",
+    "feature": "Break even",
+    "status": "needs_review"
+  },
+  {
+    "id": "048",
+    "feature": "Revenue share",
+    "status": "needs_review"
+  },
+  {
+    "id": "049",
+    "feature": "Working capital",
+    "status": "needs_review"
+  },
+  {
+    "id": "050",
+    "feature": "Discount controls",
+    "status": "needs_review"
+  },
+  {
+    "id": "051",
+    "feature": "Navigation",
+    "status": "needs_review"
+  },
+  {
+    "id": "052",
+    "feature": "Adjust assumptions",
+    "status": "needs_review"
+  },
+  {
+    "id": "053",
+    "feature": "Financial charts",
+    "status": "needs_review"
+  },
+  {
+    "id": "054",
+    "feature": "Animated workflows",
+    "status": "needs_review"
+  },
+  {
+    "id": "055",
+    "feature": "Architecture diagrams",
+    "status": "needs_review"
+  },
+  {
+    "id": "056",
+    "feature": "Product demo",
+    "status": "needs_review"
+  },
+  {
+    "id": "057",
+    "feature": "Customer scenarios",
+    "status": "needs_review"
+  },
+  {
+    "id": "058",
+    "feature": "Package configuration",
+    "status": "needs_review"
+  },
+  {
+    "id": "059",
+    "feature": "Branching",
+    "status": "needs_review"
+  },
+  {
+    "id": "060",
+    "feature": "Timelines",
+    "status": "needs_review"
+  },
+  {
+    "id": "061",
+    "feature": "Procurement",
+    "status": "needs_review"
+  },
+  {
+    "id": "062",
+    "feature": "Security",
+    "status": "needs_review"
+  },
+  {
+    "id": "063",
+    "feature": "Compliance",
+    "status": "needs_review"
+  },
+  {
+    "id": "064",
+    "feature": "Insurance",
+    "status": "needs_review"
+  },
+  {
+    "id": "065",
+    "feature": "SLA",
+    "status": "needs_review"
+  },
+  {
+    "id": "066",
+    "feature": "Roadmap",
+    "status": "needs_review"
+  },
+  {
+    "id": "067",
+    "feature": "Risk",
+    "status": "needs_review"
+  },
+  {
+    "id": "068",
+    "feature": "Compatibility",
+    "status": "needs_review"
+  },
+  {
+    "id": "069",
+    "feature": "Capacity",
+    "status": "needs_review"
+  },
+  {
+    "id": "070",
+    "feature": "Performance commitments",
+    "status": "needs_review"
+  },
+  {
+    "id": "071",
+    "feature": "Branding",
+    "status": "needs_review"
+  },
+  {
+    "id": "072",
+    "feature": "Imagery",
+    "status": "needs_review"
+  },
+  {
+    "id": "073",
+    "feature": "Transitions",
+    "status": "needs_review"
+  },
+  {
+    "id": "074",
+    "feature": "Animated demos",
+    "status": "needs_review"
+  },
+  {
+    "id": "075",
+    "feature": "3D",
+    "status": "needs_review"
+  },
+  {
+    "id": "076",
+    "feature": "Narration",
+    "status": "needs_review"
+  },
+  {
+    "id": "077",
+    "feature": "Video",
+    "status": "needs_review"
+  },
+  {
+    "id": "078",
+    "feature": "Motion graphics",
+    "status": "needs_review"
+  },
+  {
+    "id": "079",
+    "feature": "Executive themes",
+    "status": "needs_review"
+  },
+  {
+    "id": "080",
+    "feature": "Responsive layouts",
+    "status": "needs_review"
+  },
+  {
+    "id": "081",
+    "feature": "Proposals",
+    "status": "needs_review"
+  },
+  {
+    "id": "082",
+    "feature": "Discovery questions",
+    "status": "needs_review"
+  },
+  {
+    "id": "083",
+    "feature": "Speaker notes",
+    "status": "needs_review"
+  },
+  {
+    "id": "084",
+    "feature": "Negotiation",
+    "status": "needs_review"
+  },
+  {
+    "id": "085",
+    "feature": "FAQ",
+    "status": "needs_review"
+  },
+  {
+    "id": "086",
+    "feature": "Follow up",
+    "status": "needs_review"
+  },
+  {
+    "id": "087",
+    "feature": "CRM",
+    "status": "needs_review"
+  },
+  {
+    "id": "088",
+    "feature": "Contracts",
+    "status": "needs_review"
+  },
+  {
+    "id": "089",
+    "feature": "Booking",
+    "status": "needs_review"
+  },
+  {
+    "id": "090",
+    "feature": "Onboarding",
+    "status": "needs_review"
+  },
+  {
+    "id": "091",
+    "feature": "Versions",
+    "status": "needs_review"
+  },
+  {
+    "id": "092",
+    "feature": "Slide analytics",
+    "status": "needs_review"
+  },
+  {
+    "id": "093",
+    "feature": "Feedback",
+    "status": "needs_review"
+  },
+  {
+    "id": "094",
+    "feature": "Lost deals",
+    "status": "needs_review"
+  },
+  {
+    "id": "095",
+    "feature": "Won deals",
+    "status": "needs_review"
+  },
+  {
+    "id": "096",
+    "feature": "Objection frequency",
+    "status": "needs_review"
+  },
+  {
+    "id": "097",
+    "feature": "Pricing acceptance",
+    "status": "needs_review"
+  },
+  {
+    "id": "098",
+    "feature": "A/B tests",
+    "status": "needs_review"
+  },
+  {
+    "id": "099",
+    "feature": "Knowledge reuse",
+    "status": "needs_review"
+  },
+  {
+    "id": "100",
+    "feature": "Stale content",
+    "status": "needs_review"
+  }
+]

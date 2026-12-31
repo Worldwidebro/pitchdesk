@@ -1,0 +1,152 @@
+[
+  {
+    "id": "elevator",
+    "title": "Elevator",
+    "buyer": "New contact",
+    "question": "Which problem makes a second conversation worthwhile?"
+  },
+  {
+    "id": "executive",
+    "title": "Executive",
+    "buyer": "Leadership",
+    "question": "Which strategic measure changes this quarter?"
+  },
+  {
+    "id": "sales",
+    "title": "Sales",
+    "buyer": "Buyer",
+    "question": "How will you measure the return?"
+  },
+  {
+    "id": "enterprise",
+    "title": "Enterprise",
+    "buyer": "Operations and procurement",
+    "question": "What must a pilot prove before expansion?"
+  },
+  {
+    "id": "fortune-500",
+    "title": "Fortune 500",
+    "buyer": "Enterprise steering committee",
+    "question": "Which vendor, site and risk approvals govern rollout?"
+  },
+  {
+    "id": "investor",
+    "title": "Investor",
+    "buyer": "Equity investors",
+    "question": "Which milestone does the round fund?"
+  },
+  {
+    "id": "angel",
+    "title": "Angel",
+    "buyer": "Angel investors",
+    "question": "What early evidence reduces founder risk?"
+  },
+  {
+    "id": "vc",
+    "title": "Vc",
+    "buyer": "Venture funds",
+    "question": "Can distribution scale faster than costs?"
+  },
+  {
+    "id": "bank",
+    "title": "Bank",
+    "buyer": "Credit committee",
+    "question": "What cash flows support repayment?"
+  },
+  {
+    "id": "private-lender",
+    "title": "Private Lender",
+    "buyer": "Private credit",
+    "question": "What protects downside in the stress case?"
+  },
+  {
+    "id": "grant",
+    "title": "Grant",
+    "buyer": "Grant reviewer",
+    "question": "Which eligible costs deliver measurable impact?"
+  },
+  {
+    "id": "government",
+    "title": "Government",
+    "buyer": "Contracting officer",
+    "question": "How does each deliverable meet the solicitation?"
+  },
+  {
+    "id": "partner",
+    "title": "Partner",
+    "buyer": "Strategic partner",
+    "question": "Who owns delivery, accounts and economics?"
+  },
+  {
+    "id": "joint-venture",
+    "title": "Joint Venture",
+    "buyer": "Co-operators",
+    "question": "How will control and downside be shared?"
+  },
+  {
+    "id": "white-label",
+    "title": "White Label",
+    "buyer": "Reseller",
+    "question": "Who provides support under whose brand?"
+  },
+  {
+    "id": "licensing",
+    "title": "Licensing",
+    "buyer": "Licensee",
+    "question": "Which rights, territories and royalties apply?"
+  },
+  {
+    "id": "vendor",
+    "title": "Vendor",
+    "buyer": "Procurement",
+    "question": "Which qualifications and references are required?"
+  },
+  {
+    "id": "demo",
+    "title": "Demo",
+    "buyer": "Product evaluator",
+    "question": "Can we demonstrate a complete customer workflow?"
+  },
+  {
+    "id": "technical",
+    "title": "Technical",
+    "buyer": "IT leadership",
+    "question": "How will data, access and integrations be governed?"
+  },
+  {
+    "id": "acquisition",
+    "title": "Acquisition",
+    "buyer": "Acquirer",
+    "question": "Which synergies survive diligence?"
+  },
+  {
+    "id": "sponsorship",
+    "title": "Sponsorship",
+    "buyer": "Sponsor",
+    "question": "Which audience and outcomes justify spend?"
+  },
+  {
+    "id": "distribution",
+    "title": "Distribution",
+    "buyer": "Channel partner",
+    "question": "How will territories and channel margins work?"
+  },
+  {
+    "id": "franchise",
+    "title": "Franchise",
+    "buyer": "Prospective franchisee",
+    "question": "Which operating support and costs need diligence?"
+  },
+  {
+    "id": "renewal",
+    "title": "Renewal",
+    "buyer": "Existing customer",
+    "question": "Did results satisfy the original agreement?"
+  },
+  {
+    "id": "expansion",
+    "title": "Expansion",
+    "buyer": "Account owner",
+    "question": "Which proven outcome warrants another site?"
+  }
+]

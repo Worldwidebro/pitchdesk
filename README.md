@@ -149,3 +149,22 @@ This repository is a proposed provider in the Worldwidebro ecosystem. Confirm th
 - **Evidence:** Record source, revision, operating status and validated results in [[companybrain]]. Use [[SSOT]] for canonical authority and [[IzaOs]] for approved execution.
 
 [Repository service candidates](https://github.com/Worldwidebro/SSOT/blob/main/registries/repository-service-candidates.json) · [Identity](https://github.com/Worldwidebro/IDCrosslink) · [Connections](https://github.com/Worldwidebro/connections) · [Maps](https://github.com/Worldwidebro/maps) · [CompanyBrain](https://github.com/Worldwidebro/companybrain)
+
+## Permanent venture library
+
+[Browse the readiness index](ventures/README.md) or open `/interactive/staffing` for a synthetic cost comparison. The public calculator has no connection to private drafts or approved prices. The index covers 37 candidates from Worldwidebro/VentureRegistry 01-registries/MASTER-VENTURE-REGISTRY.yaml and six additional owner-context IDs as of 2026-12-30. Neither source proves ownership. Reconcile CON-001 (Ace Construction vs AceBuildsConstruction) and FIN-001 (GenixBank Lite vs GenixBanks) before confirming names. IDCrosslink candidate entries alone do not confirm identity.
+
+Run from the repository root. Use JSON arrays of id/name objects for imports. The master file currently uses JSON syntax.
+
+```sh
+node scripts/pitches.mjs sync ../VentureRegistry/01-registries/MASTER-VENTURE-REGISTRY.yaml
+node scripts/pitches.mjs draft OPS-001 enterprise
+node scripts/pitches.mjs learn OPS-001 /path/to/sanitized-feedback.json
+node scripts/pitches.mjs index
+node scripts/pitches.mjs check
+node --import tsx --test tests/*.test.ts tests/*.test.mjs
+```
+
+Sync adds IDs, rejects conflicting names and retains prior work. Review removed ventures manually. Edit a pitch.json brief and regenerate the index. For proof include claim, source and date. Feedback requires date (YYYY-MM-DD), outcome (open/won/lost), objection and lesson. Use only approved anonymized summaries. Never commit customer data, private pricing or internal negotiation notes. Review lessons before reuse. Generated Markdown is an internal draft. Verify all claims and approve each export independently.
+
+[Audience templates](registries/pitch-types.json) · [Feature review queue](registries/pitch-features.json) · [Research bookmarks](registries/pitch-resources.json). Bookmarks are leads for research, not validated integrations.

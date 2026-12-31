@@ -1,0 +1,12 @@
+{
+  "id": "OPS-001",
+  "name": "WorldwidebroStaffing",
+  "source": "priority.json",
+  "identity": "unconfirmed",
+  "audience": "Site operations and procurement",
+  "problem": "Identify uncovered shifts, lost hours and the cost of emergency coverage at one site.",
+  "offer": "Option 1 combines recruiting, onboarding coordination, scheduling and reporting. Option 2 adds approved prospecting and qualified introductions for a staffing partner. Exclude existing accounts and agree attribution before outreach.",
+  "proof": [],
+  "ask": "Nominate a site lead and procurement contact to scope a 90-day pilot. Agree on fill rate, attendance, replacement response and invoice accuracy before launch.",
+  "feedback": []
+}
