@@ -3,10 +3,10 @@
   "name": "Ace Construction",
   "source": "MASTER-VENTURE-REGISTRY.yaml",
   "identity": "unconfirmed",
-  "audience": "",
-  "problem": "",
-  "offer": "",
+  "audience": "Facilities manager",
+  "problem": "Which maintenance scopes lack clear estimates and completion records?",
+  "offer": "Review a sample scope, milestone schedule and site acceptance checklist.",
   "proof": [],
-  "ask": "",
+  "ask": "Confirm the operating entity and select a walkthrough site.",
   "feedback": []
 }

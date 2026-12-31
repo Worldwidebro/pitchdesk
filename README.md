@@ -168,3 +168,17 @@ node --import tsx --test tests/*.test.ts tests/*.test.mjs
 Sync adds IDs, rejects conflicting names and retains prior work. Review removed ventures manually. Edit a pitch.json brief and regenerate the index. For proof include claim, source and date. Feedback requires date (YYYY-MM-DD), outcome (open/won/lost), objection and lesson. Use only approved anonymized summaries. Never commit customer data, private pricing or internal negotiation notes. Review lessons before reuse. Generated Markdown is an internal draft. Verify all claims and approve each export independently.
 
 [Audience templates](registries/pitch-types.json) · [Feature review queue](registries/pitch-features.json) · [Research bookmarks](registries/pitch-resources.json). Bookmarks are leads for research, not validated integrations.
+
+## Vercel preparation queue
+
+[Open the full project list sorted by next action](ventures/READINESS.md). This dated inventory extends the initial seed above. It is an internal planning view. Proposed briefs are discovery hypotheses. Verify capability, buyer, ownership, evidence and commercial terms before use.
+
+Refresh registries/vercel-projects.json from all team projects, taking the most recent production deployment per project, including failed or pending attempts. Store only the listed metadata fields. Join IDCrosslink by project ID, preserve unresolved rows and review aliases. Update expectedProjects from the independent team count. Run the pitch sync for new matched IDs, then run:
+
+```sh
+node scripts/pitches.mjs index
+node scripts/readiness.mjs
+node scripts/readiness.mjs --check
+```
+
+The preparation queue uses the brief and proof records, identity exceptions and deployment state. It does not import commercial readiness percentages or publish private data. Rebuild both reports after edits. A proof record triggers manual review only.

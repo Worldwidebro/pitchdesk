@@ -1,0 +1,980 @@
+{
+  "team": "worldwidebros-projects",
+  "asOf": "2026-12-30",
+  "expectedProjects": 97,
+  "projects": [
+    {
+      "id": "prj_ZcLPlxy8Sx0eBHpkEyLr8IQg2ZTe",
+      "name": "angelsindaylight",
+      "repo": "Worldwidebro/Angelsindaylight",
+      "state": "READY",
+      "deployment": "dpl_FCfN4F7wF9zSLq7MzRjp55TXkZm4",
+      "commit": "d3f85cbebca616a5e8ab3e6d53dd2619daf19da7",
+      "venture": "EC-001-Angels-in-Daylight",
+      "label": "Angels In Daylight"
+    },
+    {
+      "id": "prj_cCcHYynKdQbQMFrtTUBPJiubSTvo",
+      "name": "arbitrage-nexus",
+      "repo": "Worldwidebro/arbitrage-nexus",
+      "state": "READY",
+      "deployment": "dpl_9LVgTazwpj5YFnEMnrMDsZtg7M1a",
+      "commit": "73d2754b619f8c764550068896aa91ed84134b18",
+      "venture": null,
+      "label": null,
+      "candidate": "ARBITRAGE-001"
+    },
+    {
+      "id": "prj_owXz9gvsdNoxsorbSuxD0KTbnTrF",
+      "name": "baddiesboutique",
+      "repo": "Worldwidebro/BaddiesBoutique",
+      "state": "READY",
+      "deployment": "dpl_7PMeR3obKbujVESDEGCyFwMABFJQ",
+      "commit": "0643b88f190f5cf5f352b34342496a4e931bc6bf",
+      "venture": "EC-118",
+      "label": "Baddies Boutique"
+    },
+    {
+      "id": "prj_aJwomXEt7asT9QijItWxvMazjsk4",
+      "name": "bloom-community-hub",
+      "repo": "Worldwidebro/bloom-community-hub",
+      "state": "READY",
+      "deployment": "dpl_GjRdZu7ehrzMvUTNCNXssTvbswcq",
+      "commit": "fea4c5720a8d361fa1abd23bdfe38743c816cc34",
+      "venture": null,
+      "label": null
+    },
+    {
+      "id": "prj_YDfSEa9QZLlXQVSPmveOyggaPpJU",
+      "name": "charlottestaste",
+      "repo": "Worldwidebro/CharlottesTaste",
+      "state": "READY",
+      "deployment": "dpl_FhzizbGFBDxKayKSgXeiMFYThyoh",
+      "commit": "c89950c7593b85077bc50700298fb0c97918445a",
+      "venture": "COMM-043",
+      "label": "Local Food Network Ai"
+    },
+    {
+      "id": "prj_8eBf0YsdvczdDroxpfJ7LnITs35J",
+      "name": "comm-002-brotherhood-coaching-network",
+      "repo": "Worldwidebro/comm-002-brotherhood-coaching-network",
+      "state": "READY",
+      "deployment": "dpl_5ZtPGXYzya1mAzkr88idncXuTvUb",
+      "commit": "3261070a2c891622399b8f4593f46e8c8ef2a0bc",
+      "venture": "COMM-002",
+      "label": "Brotherhood Coaching Network"
+    },
+    {
+      "id": "prj_vBbfwDzjU3L5iShF9Wx2G53GdmcX",
+      "name": "comm-003-ace-senior-care-connect",
+      "repo": "Worldwidebro/comm-003-ace-senior-care-connect",
+      "state": "READY",
+      "deployment": "dpl_5HABdkUF2azNnK6NfWscGH95w4u2",
+      "commit": "8eaf605d50078802ea32bc908ebfcc661a4b94d3",
+      "venture": "COMM-003",
+      "label": "Ace Senior Care Connect"
+    },
+    {
+      "id": "prj_AcL7VDQtNUj1BqORec7jLwbd7ABT",
+      "name": "comm-004-community-outreach-nonprofit",
+      "repo": "Worldwidebro/comm-004-community-outreach-nonprofit",
+      "state": "READY",
+      "deployment": "dpl_5MMSSx1R3zHffwP57RBd965bcCGk",
+      "commit": "076757e68970ac90ebadce801f757778cef34501",
+      "venture": "COMM-004",
+      "label": "Community Outreach Nonprofit"
+    },
+    {
+      "id": "prj_jEwHc3eGRJ7Tz1I45J2Z58rPTSn5",
+      "name": "comm-005-ace-food-security-ai",
+      "repo": "Worldwidebro/comm-005-ace-food-security-ai",
+      "state": "READY",
+      "deployment": "dpl_HPoxJQNnBj8eqnJkjcw6ddRdp4Wm",
+      "commit": "db0b678c3629d666cd7f5035d484f224fe4b61af",
+      "venture": "COMM-005",
+      "label": "Ace Food Security Ai"
+    },
+    {
+      "id": "prj_SCLYuOqGmuN6jrzDhQvMGHhYJuu2",
+      "name": "comm-006-community-technology-access-ai",
+      "repo": "Worldwidebro/comm-006-community-technology-access-ai",
+      "state": "READY",
+      "deployment": "dpl_HE3LZvXjMJLVfsQXZdTx7cEPVhJP",
+      "commit": "479efc20b5067893dec370e3092b9c7b559660b4",
+      "venture": "COMM-006",
+      "label": "Community Technology Access Ai"
+    },
+    {
+      "id": "prj_Q2Iq5PGHSezO1FgXoy5DO9lGs8C0",
+      "name": "comm-007-youth-leadership-ai",
+      "repo": "Worldwidebro/comm-007-youth-leadership-ai",
+      "state": "READY",
+      "deployment": "dpl_4ecNoqJvfmgSpPpFwzTKcSRvptYv",
+      "commit": "fc55c2f29d5cfdd81d32264d9980eccdbaec3714",
+      "venture": "COMM-007",
+      "label": "Youth Leadership Ai"
+    },
+    {
+      "id": "prj_49J98snZhBwZ0VNu39LjnZChfSCu",
+      "name": "comm-008-community-fundraising-ai",
+      "repo": "Worldwidebro/comm-008-community-fundraising-ai",
+      "state": "READY",
+      "deployment": "dpl_2QjfJYiuSKTDr8A4a8L1Ddxma4V4",
+      "commit": "0f2dd58fdb748a2baea162b1342184020c9f848c",
+      "venture": "COMM-008",
+      "label": "Community Fundraising Ai"
+    },
+    {
+      "id": "prj_mExavJCmzAy2AnMjUssoFJw8fNI7",
+      "name": "comm-009-volunteer-hub-ai",
+      "repo": "Worldwidebro/comm-009-volunteer-hub-ai",
+      "state": "READY",
+      "deployment": "dpl_FVPDEonJXL9sGkKzV5FR47Fn3S8a",
+      "commit": "70e74211f88b98650dbb8504a90acb69925947b5",
+      "venture": "COMM-009",
+      "label": "Volunteer Hub Ai"
+    },
+    {
+      "id": "prj_XPsLMlySgsguWYY3CpkJcpzcaWXO",
+      "name": "comm-010-disaster-relief-ai",
+      "repo": "Worldwidebro/comm-010-disaster-relief-ai",
+      "state": "READY",
+      "deployment": "dpl_FDsevD5L7oRGCM72von4Ym9M4iuw",
+      "commit": "3e0660fb70d5135773db27bbb9d2679aa6769332",
+      "venture": "COMM-010",
+      "label": "Disaster Relief Ai"
+    },
+    {
+      "id": "prj_cfFtoVWVkmW7e4DdJZXMg0P34KKP",
+      "name": "comm-011-indigenous-creator-hub",
+      "repo": "Worldwidebro/comm-011-indigenous-creator-hub",
+      "state": "READY",
+      "deployment": "dpl_4gS9SpWzsguaSmXDAZzdrXXiHXG1",
+      "commit": "c71bfe25096af3bfb8240bebf43414d7f8f75e6b",
+      "venture": "COMM-011",
+      "label": "Indigenous Creator Hub"
+    },
+    {
+      "id": "prj_wT7pZRCIzoUnO3CZ0XrY7eupQ41Y",
+      "name": "comm-012-black-art-museum-ai",
+      "repo": "Worldwidebro/WorldwideART",
+      "state": "READY",
+      "deployment": "dpl_BP5SDdkDgfXfxSmcvwB7HFTuTheH",
+      "commit": "d29bee8ca03a51585b45952785ffb4108418b7e4",
+      "venture": "COMM-012",
+      "label": "Black Art Museum Ai"
+    },
+    {
+      "id": "prj_EJSHgVCuAQ3LcMvs61jalnz2cpS8",
+      "name": "comm-013-women-s-empowerment-network",
+      "repo": "Worldwidebro/comm-013-women-s-empowerment-network",
+      "state": "READY",
+      "deployment": "dpl_5ddMLoFgqk6onNUo6H8tqdEVN3MJ",
+      "commit": "48c9d2d420d97d2b8016cb7731ab3d75da136101",
+      "venture": "COMM-013",
+      "label": "Women S Empowerment Network"
+    },
+    {
+      "id": "prj_eYQT6FYTOVAph3QOQhVrMV6sOquA",
+      "name": "comm-014-veterans-support-ai",
+      "repo": "Worldwidebro/comm-014-veterans-support-ai",
+      "state": "READY",
+      "deployment": "dpl_GRezW8vemregkMnj9v2FK68XR6ZF",
+      "commit": "77fa9f641a0891cccdb2b54c635ff4628ac1b6dd",
+      "venture": "COMM-014",
+      "label": "Veterans Support Ai"
+    },
+    {
+      "id": "prj_11CxYmHQAfr6HHO45n4UZFcUN1kC",
+      "name": "comm-015-youth-mentorship-program",
+      "repo": "Worldwidebro/comm-015-youth-mentorship-program",
+      "state": "READY",
+      "deployment": "dpl_6oCsxoEy8eJALh6XbsCmoi6Cik6P",
+      "commit": "c66703144dc654da164f526f57bb83ef438a2231",
+      "venture": "COMM-015",
+      "label": "Youth Mentorship Program"
+    },
+    {
+      "id": "prj_xRYi5tN4bEkgkZyUbduoJmFjEEy5",
+      "name": "comm-016-community-health-ai",
+      "repo": "Worldwidebro/comm-016-community-health-ai",
+      "state": "READY",
+      "deployment": "dpl_9zNs8YV1ejgTwodVgjpqBHtC6z6u",
+      "commit": "34b38f398f6f1bb0375edb1a6611ef18c997e3ed",
+      "venture": "COMM-016",
+      "label": "Community Health Ai"
+    },
+    {
+      "id": "prj_AahbGUO7XjsXMXtB6nYSP4dbiO8r",
+      "name": "comm-017-local-business-directory",
+      "repo": "Worldwidebro/comm-017-local-business-directory",
+      "state": "READY",
+      "deployment": "dpl_En6YooXdY1ZSxAvgy3GLNcm77uwR",
+      "commit": "04ede752c43ac1e51f07d5f55a4f4b409ba62373",
+      "venture": "COMM-017",
+      "label": "Local Business Directory"
+    },
+    {
+      "id": "prj_16cnz06TxuN4lgRVXinDNmQKA3bq",
+      "name": "comm-018-neighborhood-watch-ai",
+      "repo": "Worldwidebro/comm-018-neighborhood-watch-ai",
+      "state": "READY",
+      "deployment": "dpl_4egtKWpjnv2v2nn3TpSyyyCUPj9t",
+      "commit": "842b8521189c3588795635a9e106dd1bfe4589bd",
+      "venture": "COMM-018",
+      "label": "Neighborhood Watch Ai"
+    },
+    {
+      "id": "prj_RPKyg8e0HVBAot9R847jjZ9PsnwT",
+      "name": "comm-019-community-garden-ai",
+      "repo": "Worldwidebro/comm-019-community-garden-ai",
+      "state": "READY",
+      "deployment": "dpl_H8AFJLEiYmCvXnq9rT9jeasMVQVR",
+      "commit": "6a5762474c6ff8e3dd4691ae6e603abbf5e5dc16",
+      "venture": "COMM-019",
+      "label": "Community Garden Ai"
+    },
+    {
+      "id": "prj_OUahccpXQH5IJtviAXBGL89gODDC",
+      "name": "comm-020-public-transportation-ai",
+      "repo": "Worldwidebro/comm-020-public-transportation-ai",
+      "state": "READY",
+      "deployment": "dpl_Git6qxgT1QvhozN2TLpPLeF7qSqx",
+      "commit": "6341674b6f3e30ac5b82ee7b2e2f294cfb3ffefd",
+      "venture": "COMM-020",
+      "label": "Public Transportation Ai"
+    },
+    {
+      "id": "prj_eMmKCHd2iOG4STKjyVAjk4VoSXPU",
+      "name": "comm-021-housing-assistance-ai",
+      "repo": "Worldwidebro/comm-021-housing-assistance-ai",
+      "state": "READY",
+      "deployment": "dpl_9a1Wf5nB3KWoeRSqebF5uPQF76JC",
+      "commit": "c5a34f8268d873c6e45728b7ac1369ed6a79018e",
+      "venture": "COMM-021",
+      "label": "Housing Assistance Ai"
+    },
+    {
+      "id": "prj_C49QS4BpaCExnSUFPYZ1BBHXV6EN",
+      "name": "comm-022-job-training-center",
+      "repo": "Worldwidebro/comm-022-job-training-center",
+      "state": "READY",
+      "deployment": "dpl_BKLyRLWUVT17SFLqPpqDhB2TffW2",
+      "commit": "2f99fa9ec139ee0d8524945155aebe5f5da9dbc4",
+      "venture": "COMM-022",
+      "label": "Job Training Center"
+    },
+    {
+      "id": "prj_OXpWhaW4SeIwQMND2vV6hfOJIpAO",
+      "name": "comm-023-elder-companion-ai",
+      "repo": "Worldwidebro/comm-023-elder-companion-ai",
+      "state": "READY",
+      "deployment": "dpl_9gexnimWTorRYnJNzPCfHoMzLpLm",
+      "commit": "8e4e8621494261d66e450a4e7515454dcee699e8",
+      "venture": "COMM-023",
+      "label": "Elder Companion Ai"
+    },
+    {
+      "id": "prj_IOYzPrDcLn93KeNk1ZOkY3UzhH1y",
+      "name": "comm-025-community-legal-aid",
+      "repo": "Worldwidebro/comm-025-community-legal-aid",
+      "state": "READY",
+      "deployment": "dpl_5zb7QZzJbqnUH8XsqkVJQYwqTJxT",
+      "commit": "7d3d0896050ed52f61bf1b2fb96ea3010ea68d95",
+      "venture": "COMM-025",
+      "label": "Community Legal Aid"
+    },
+    {
+      "id": "prj_QkXEE9cGTjl3StdXvVywaErBWZdo",
+      "name": "comm-026-public-education-ai",
+      "repo": "Worldwidebro/comm-026-public-education-ai",
+      "state": "READY",
+      "deployment": "dpl_3XVQBKgxKnZBaU8nr4Ar4GQfAETE",
+      "commit": "4fee3471cc6a1009e390b1643aeb4be46906e979",
+      "venture": "COMM-026",
+      "label": "Public Education Ai"
+    },
+    {
+      "id": "prj_7kC1fHhtng3kKAFeAxzDiIa3qiAa",
+      "name": "comm-027-local-government-ai",
+      "repo": "Worldwidebro/comm-027-local-government-ai",
+      "state": "READY",
+      "deployment": "dpl_7QiyUy4oaVGujeMBZstpWmacC9zW",
+      "commit": "9ab15872bd250056f4d168df390c03c19d198479",
+      "venture": "COMM-027",
+      "label": "Local Government Ai"
+    },
+    {
+      "id": "prj_VBELlHhF9bscH7qPZ6SffWD2uyOc",
+      "name": "comm-028-public-safety-ai",
+      "repo": "Worldwidebro/comm-028-public-safety-ai",
+      "state": "READY",
+      "deployment": "dpl_CHZMxAHDWyYcRNeV9o7vAWu2vQci",
+      "commit": "4236a73d72a7c5b65759f204a17ae7d58494d993",
+      "venture": "COMM-028",
+      "label": "Public Safety Ai"
+    },
+    {
+      "id": "prj_q0FErHQXT5LL28INkWOsmDrPMetO",
+      "name": "comm-029-community-wellness-ai",
+      "repo": "Worldwidebro/comm-029-community-wellness-ai",
+      "state": "READY",
+      "deployment": "dpl_ELTSSPiPcZWvB6HLK3STEbcpJsAk",
+      "commit": "69c5f9b45e5d303bbcd7f97aeed7617c1d32f6a5",
+      "venture": "COMM-029",
+      "label": "Community Wellness Ai"
+    },
+    {
+      "id": "prj_G9iN66DvoVh3v7oSKhoiLj276LSB",
+      "name": "comm-030-cultural-exchange-ai",
+      "repo": "Worldwidebro/comm-030-cultural-exchange-ai",
+      "state": "READY",
+      "deployment": "dpl_54bXrCuqPNEXJNCyRLpW5BFCWf3U",
+      "commit": "62fb9acf2d2d85daa417620d90488ed01f3a336c",
+      "venture": "COMM-030",
+      "label": "Cultural Exchange Ai"
+    },
+    {
+      "id": "prj_DsnhUsZmvqtxjAvKsI8TuIawuFWE",
+      "name": "comm-031-community-investment-ai",
+      "repo": "Worldwidebro/comm-031-community-investment-ai",
+      "state": "READY",
+      "deployment": "dpl_5BV1XNvUgkKmbETvgHrz3uijSftJ",
+      "commit": "b2f9ca6592afd5360eb2abe83f7949fff906b5df",
+      "venture": "COMM-031",
+      "label": "Community Investment Ai"
+    },
+    {
+      "id": "prj_PtNhA3YN8HjY0x5fMT7PRiUshQTz",
+      "name": "comm-032-public-health-ai",
+      "repo": "Worldwidebro/comm-032-public-health-ai",
+      "state": "READY",
+      "deployment": "dpl_24QdSd5mGPkrxWJobbZ5LxpVwgtn",
+      "commit": "b93c90d1aa30b0ae6893084fe92c420701d80f17",
+      "venture": "COMM-032",
+      "label": "Public Health Ai"
+    },
+    {
+      "id": "prj_3nuW5t6gqeKpp8Ud98vjrET0J1OR",
+      "name": "comm-033-youth-innovation-hub",
+      "repo": "Worldwidebro/comm-033-youth-innovation-hub",
+      "state": "READY",
+      "deployment": "dpl_7r8TXXai2dDb39zrSrSLMgFnVuux",
+      "commit": "417d2f1a0956d0570559921c898a42a5cdcfe038",
+      "venture": "COMM-033",
+      "label": "Youth Innovation Hub"
+    },
+    {
+      "id": "prj_OR9TuwLU6E7nbFpubqr4JGcB3JJJ",
+      "name": "comm-034-senior-tech-support",
+      "repo": "Worldwidebro/comm-034-senior-tech-support",
+      "state": "READY",
+      "deployment": "dpl_3PHZwGPCepaLYA6C9GDQ84hzWHAY",
+      "commit": "c67303f44cacf59bd394c1fe9cef2d135bf7678f",
+      "venture": "COMM-034",
+      "label": "Senior Tech Support"
+    },
+    {
+      "id": "prj_0WsaPhqBTiS0e0pnfF4xSIWDCElP",
+      "name": "comm-035-community-arts-ai",
+      "repo": "Worldwidebro/comm-035-community-arts-ai",
+      "state": "READY",
+      "deployment": "dpl_69oihBotmnEkimuCYjYQ6pgiYys5",
+      "commit": "b0260e5076ad986921d87f6e10f109e4fa93954b",
+      "venture": "COMM-035",
+      "label": "Community Arts Ai"
+    },
+    {
+      "id": "prj_HPQwU3lN38Njjf8XYtbK441dB8wz",
+      "name": "comm-036-public-infrastructure-ai",
+      "repo": "Worldwidebro/comm-036-public-infrastructure-ai",
+      "state": "READY",
+      "deployment": "dpl_DT9ZdJLYi7vmzfaH3DZdbSEYmQ11",
+      "commit": "e11aa07037c55858435c3d608dd1b3e4b8f65bd4",
+      "venture": "COMM-036",
+      "label": "Public Infrastructure Ai"
+    },
+    {
+      "id": "prj_kXyZoB5o7jsS7OIEoXuY57evPSL7",
+      "name": "comm-037-neighborhood-development-ai",
+      "repo": "Worldwidebro/comm-037-neighborhood-development-ai",
+      "state": "READY",
+      "deployment": "dpl_GBHSEgwtoGotvcHBwPjMUgAozBWt",
+      "commit": "782df15191cd47bf26d1a6b4baee8d0ef54f9452",
+      "venture": "COMM-037",
+      "label": "Neighborhood Development Ai"
+    },
+    {
+      "id": "prj_W891vngevEvkuRlgDtuqwbk7nRgL",
+      "name": "comm-038-community-policing-ai",
+      "repo": "Worldwidebro/comm-038-community-policing-ai",
+      "state": "READY",
+      "deployment": "dpl_3wLHuUQFHQ7BgqQDMdwjCaXUar3T",
+      "commit": "304d9098b4673deaec3b2b72b1aed62c26c2a6fd",
+      "venture": "COMM-038",
+      "label": "Community Policing Ai"
+    },
+    {
+      "id": "prj_9sAJ5E6O7kgskUIkdtjsrxp9sXti",
+      "name": "comm-039-public-space-ai",
+      "repo": "Worldwidebro/comm-039-public-space-ai",
+      "state": "READY",
+      "deployment": "dpl_4bQAGNFn5ZH4U5uXAUCT8ZEmaVSi",
+      "commit": "47479464dad14b71a02d1e1c286851b390e8f9e8",
+      "venture": "COMM-039",
+      "label": "Public Space Ai"
+    },
+    {
+      "id": "prj_bBk1qrmrLTIcKKDAL8kTBMq6lFHF",
+      "name": "comm-040-community-recycling-ai",
+      "repo": "Worldwidebro/comm-040-community-recycling-ai",
+      "state": "READY",
+      "deployment": "dpl_FvGPWk7uZYNtB5zrL4XHQWAUyE2E",
+      "commit": "e7d791ea89d50ef3f59195ae87d188973b391ba9",
+      "venture": "COMM-040",
+      "label": "Community Recycling Ai"
+    },
+    {
+      "id": "prj_aX9XJWVG6jJFTMxYdZiIygXaojiG",
+      "name": "comm-041-public-wi-fi-ai",
+      "repo": "Worldwidebro/comm-041-public-wi-fi-ai",
+      "state": "READY",
+      "deployment": "dpl_83QTYZm1cBfjMR8mxNwGpRF8rb3g",
+      "commit": "e6272f3c680e3d49ccbfb16b035cb0318cab2f51",
+      "venture": "COMM-041",
+      "label": "Public Wi Fi Ai"
+    },
+    {
+      "id": "prj_IBKmaNRFpupZ1UV0lUpBPtOH54rF",
+      "name": "comm-042-community-energy-ai",
+      "repo": "Worldwidebro/comm-042-community-energy-ai",
+      "state": "READY",
+      "deployment": "dpl_HP34jvWQ41MRTqTZCtcPf2K8be8W",
+      "commit": "989265fc0cf6d06d586a7422c28a49e648af5763",
+      "venture": "COMM-042",
+      "label": "Community Energy Ai"
+    },
+    {
+      "id": "prj_GUvqNSQQEuvij1tFvF48jbbSFgSG",
+      "name": "comm-044-community-volunteering-ai",
+      "repo": "Worldwidebro/comm-044-community-volunteering-ai",
+      "state": "READY",
+      "deployment": "dpl_CfGdhM5a6khXBVtYr4JaNfcgVSzN",
+      "commit": "f33c789a50f90623d5817eac7b76b21b6b63c175",
+      "venture": "COMM-044",
+      "label": "Community Volunteering Ai"
+    },
+    {
+      "id": "prj_Suu5IxedN2Bkgx25zv8bHaAQ6kUF",
+      "name": "comm-045-public-childcare-ai",
+      "repo": "Worldwidebro/comm-045-public-childcare-ai",
+      "state": "READY",
+      "deployment": "dpl_7XxPtpFf9Jtt3rRfdCSwEV68K1E2",
+      "commit": "9fa20133914b8f7b2806edbd29d84b9aa4139a7d",
+      "venture": "COMM-045",
+      "label": "Public Childcare Ai"
+    },
+    {
+      "id": "prj_hpRNO7k2ZWmv3GHmnSEpSE0TSNUO",
+      "name": "comm-046-community-pet-care-ai",
+      "repo": "Worldwidebro/comm-046-community-pet-care-ai",
+      "state": "READY",
+      "deployment": "dpl_DfE9xL31wXe5VXRSU6YatAcY8reT",
+      "commit": "3d9fa9c86accfabf2ff1e3bf01defb4189355957",
+      "venture": "COMM-046",
+      "label": "Community Pet Care Ai"
+    },
+    {
+      "id": "prj_DWVDuwHRIG6Fb0Oub2NHvBACZkpf",
+      "name": "comm-047-public-fitness-ai",
+      "repo": "Worldwidebro/WorldwideFitness",
+      "state": "READY",
+      "deployment": "dpl_3gt9im5D372arhhFjaTVyr7zGA3T",
+      "commit": "6b4384b1fc1bdde8ccbbc97c2a213b4265389ed1",
+      "venture": "COMM-047",
+      "label": "Worldwidebro Public Fitness"
+    },
+    {
+      "id": "prj_p2cnhiD8WG6Milm3ivQHTQpq2jVJ",
+      "name": "comm-048-community-transportation-ai",
+      "repo": "Worldwidebro/comm-048-community-transportation-ai",
+      "state": "READY",
+      "deployment": "dpl_2f3roVxEJT3cKbh4nnatTJTT1CZJ",
+      "commit": "3fd9858ed88d65f4a33c19fc3c9196f84ced1096",
+      "venture": "COMM-048",
+      "label": "Community Transportation Ai"
+    },
+    {
+      "id": "prj_V9TVCQ1nE6nhYorBNQraIA5N23QU",
+      "name": "comm-049-public-event-ai",
+      "repo": "Worldwidebro/comm-049-public-event-ai",
+      "state": "READY",
+      "deployment": "dpl_Fvv4msHGtB72tAzFv5XESa9N3V64",
+      "commit": "d6e7d11b0c37b0a41648eb18652252ffb7ce21fe",
+      "venture": "COMM-049",
+      "label": "Public Event Ai"
+    },
+    {
+      "id": "prj_hXlE3FyTRd9DbVO6QCSDMaH4WFAF",
+      "name": "comm-050-community-cultural-ai",
+      "repo": "Worldwidebro/comm-050-community-cultural-ai",
+      "state": "READY",
+      "deployment": "dpl_5hTsQVdJizrHoF4tMJbMNcoEotoM",
+      "commit": "95fcafd1a48315cdf989aa945bc6eb7f0414a123",
+      "venture": "COMM-050",
+      "label": "Community Cultural Ai"
+    },
+    {
+      "id": "prj_CfABCZOzSbWA0I877ljotJTlcFd9",
+      "name": "communityyouthinlearningbyaction",
+      "repo": "Worldwidebro/CommunityYouthInLearningByAction",
+      "state": "READY",
+      "deployment": "dpl_5dznYeXdsbRq7rSnnGG8ysTFbmpm",
+      "commit": "f9134850e3b3ded410c49534a5e247236d6a5571",
+      "venture": "COMM-024",
+      "label": "Worldwidebro Youth Sports"
+    },
+    {
+      "id": "prj_OKozhUq9iZJJMhR7ez3lXEJFNJLc",
+      "name": "con-001-ace-construction",
+      "repo": "Worldwidebro/AceBuildsConstruction",
+      "state": "READY",
+      "deployment": "dpl_2eShWQib249QocxWvgm8Q6qnoq5t",
+      "commit": "9aa6f14df7e9056f1da0af5c7aabf11ed71c2c6a",
+      "venture": "CON-001",
+      "label": "ACE Builds Construction",
+      "review": "Reconcile legacy brief name with current repository"
+    },
+    {
+      "id": "prj_mXM4b9URELtiCMytKj0KhgkpL0Hb",
+      "name": "constructionos-dashboard",
+      "repo": "Worldwidebro/Con-001-Admin",
+      "state": "READY",
+      "deployment": "dpl_3NpZZus9svsCGpCiivxzAzVaRd1P",
+      "commit": "cf5bde79e063b7556aa43074babe8d1107d80679",
+      "venture": null,
+      "label": "constructionos-dashboard"
+    },
+    {
+      "id": "prj_VD11PVg91WsA51BRs6WIrmmJGULy",
+      "name": "couplesthatlast",
+      "repo": "Worldwidebro/CouplesThatLast",
+      "state": "READY",
+      "deployment": "dpl_pgWUAAyjN8Qc9xxhSCHQrGUwSVpw",
+      "commit": "6c0d165844737ee97741331b80b68ffa42081533",
+      "venture": "COMM-051",
+      "label": "CouplesThatLast"
+    },
+    {
+      "id": "prj_BdwDJKoZ2NKfmrcB0Okf3WvxwHFf",
+      "name": "divine-johns-portfolio",
+      "repo": null,
+      "state": "READY",
+      "deployment": "dpl_CvAtZVdvKZXsyuzM8hujwnpnoN18",
+      "venture": null,
+      "label": null
+    },
+    {
+      "id": "prj_QuI4sCcM6G0kuiIporV5TsNyHJwE",
+      "name": "edu-013-automated-empire-book",
+      "repo": "Worldwidebro/WorldwidebroAutomatedEmpire",
+      "state": "READY",
+      "deployment": "dpl_4gSPdM2EgjQKPKCDuP9bCfa5z5C3",
+      "commit": "ac9896352bb45cf4b1e4e034241b4c261f320732",
+      "venture": "EDU-013",
+      "label": "Automated Empire Book"
+    },
+    {
+      "id": "prj_KAS9T62PKbBrxKT1dxykIkkjiq5c",
+      "name": "edu-landing-kit-template",
+      "repo": null,
+      "state": "READY",
+      "deployment": "dpl_7dj188LeK3m3WxFfWNiDQT5vEm6n",
+      "venture": null,
+      "label": null
+    },
+    {
+      "id": "prj_dvpuQRXclb842aI513waulHRWeLW",
+      "name": "genixbanks",
+      "repo": "Worldwidebro/GenixBanks",
+      "state": "READY",
+      "deployment": "dpl_EwprzEVmVYLRAFBbRWmZ5gkuwW7t",
+      "commit": "54ea9da9a75a48e13f33bf1660b9f7c888cf283d",
+      "venture": "FIN-001",
+      "label": "GenixBanks",
+      "review": "Reconcile legacy brief name with current repository"
+    },
+    {
+      "id": "prj_zcBRMO6VFFwHcuEPR53MAo5cWy88",
+      "name": "healthroute-courier",
+      "repo": "Worldwidebro/HealthRoute-Courier",
+      "state": "READY",
+      "deployment": "dpl_6YaLvnXvApYXYn8YyrNRbsih2DJT",
+      "commit": "6c2a9323a8e840169fb1ada2bc63e6230cf5d10d",
+      "venture": "LT-005",
+      "label": "HealthRoute Courier"
+    },
+    {
+      "id": "prj_gyyGRcpqbs7ujPzeQ2bFQGrkrwaI",
+      "name": "heat-radio",
+      "repo": "Worldwidebro/HeatRadio",
+      "state": "READY",
+      "deployment": "dpl_DJFypHYXNZEKAxe2kTXu8W2cmrVT",
+      "commit": "b29b094916016b39e08e8c5a5b5d9cb4270b3952",
+      "venture": "MC-021",
+      "label": "HeatRadio"
+    },
+    {
+      "id": "prj_V8XFGeBWt7ZQvEmw40RUlzWz5jff",
+      "name": "izaos",
+      "repo": "Worldwidebro/IzaOs",
+      "state": "READY",
+      "deployment": "dpl_DE5nv9BNJwq2sSDEr9efPMmRsW4T",
+      "commit": "15fd0bcc376a92701fbe84d8774173aae91a8415",
+      "venture": "TECH-062",
+      "label": "IZA OS"
+    },
+    {
+      "id": "prj_iaOhVKyviC7mpaRJhbOmqzY9dI2N",
+      "name": "kosmic-kitty",
+      "repo": "Worldwidebro/kosmickittyv2",
+      "state": "READY",
+      "deployment": "dpl_CyfFVuSKv6bztDD34DUXj1jZ3GSx",
+      "commit": "4e6e9b6b326600dd08cfa1f57987b6573664a4ca",
+      "venture": "EC-112",
+      "label": "Kosmic Kitty"
+    },
+    {
+      "id": "prj_s07iXAEnKTGusqcih1pih5IBYBvh",
+      "name": "luxurymedspa",
+      "repo": "Worldwidebro/LuxuryMedspa",
+      "state": "READY",
+      "deployment": "dpl_8AhHYKF4eGdm6waVCPZb67yPv5Sb",
+      "commit": "c8022f4e3b90dac1b4e50d66773afabd161c1c97",
+      "venture": "BW-041",
+      "label": "LuxuryMedspa"
+    },
+    {
+      "id": "prj_mqcLKYOQuDQl5hKcEMVpsPOv1J96",
+      "name": "marionlabs",
+      "repo": "Worldwidebro/MarionLabs",
+      "state": "READY",
+      "deployment": "dpl_55ifzhFSpMh3vsC3ksDQkqyJxPQk",
+      "commit": "2a429d4dafac1ceae49ba66f7661150494254957",
+      "venture": "EM-035",
+      "label": "Health Equity Ai"
+    },
+    {
+      "id": "prj_goM7LLYenqi9iIEHEbDzaKd5Y9lt",
+      "name": "mentaljewel",
+      "repo": "Worldwidebro/MentalJewel",
+      "state": "READY",
+      "deployment": "dpl_7FUD9tbydhGoiKrnGRGFbvWgDPss",
+      "commit": "7d9254ee32eb33397349ee19a43f6d2dfca472ef",
+      "venture": "EM-051",
+      "label": "MentalJewel"
+    },
+    {
+      "id": "prj_kgrMLtghom6wV0M10N8iB4X9lawI",
+      "name": "nerdybiz-pilot",
+      "repo": "Worldwidebro/NerdyBiz",
+      "state": "READY",
+      "deployment": "dpl_HoxwEFhfQ5uJ5925oxMCeLtyxg7Z",
+      "commit": "77b4f1c3d4c41169fae1c1fa8c48fb33bad59485",
+      "venture": "FIN-040",
+      "label": "NerdyBiz"
+    },
+    {
+      "id": "prj_bfAnhkpY2BX1j4sWtRV4GYc19NJ0",
+      "name": "pitch-kit",
+      "repo": "Worldwidebro/pitchdesk",
+      "state": "BUILDING",
+      "deployment": "dpl_AEKeqtmpsT9sT22LxfYvkHp8B1Uu",
+      "commit": "5729cb3f7f423abf9303b65ed84c46092ddd544c",
+      "venture": null,
+      "label": "pitch-kit",
+      "previousRepo": "Worldwidebro/pitch-kit"
+    },
+    {
+      "id": "prj_esSuWk6ouS4fsh6zHummKwMnxI1a",
+      "name": "site",
+      "repo": "Worldwidebro/WorldWideLegal",
+      "state": "READY",
+      "deployment": "dpl_2oM79LBd8me7dw5M9kFFqB6ScVqL",
+      "commit": "6372bc891bccff646602f9960f34ab35043312ec",
+      "venture": "LEGAL",
+      "label": "Worldwide Legal"
+    },
+    {
+      "id": "prj_5NijM65bRXFNr96b2l7NmhfwGT7a",
+      "name": "tacestudios",
+      "repo": "Worldwidebro/TaceStudios",
+      "state": "READY",
+      "deployment": "dpl_2khu87s3y2LGskFcPK6CJdRP5L4B",
+      "commit": "30c7d4459c41e8ec56a67b00352004d80a963072",
+      "venture": "MC-006",
+      "label": "Video Production Company"
+    },
+    {
+      "id": "prj_l0V01pSkbLpaxwY9bZWjywjpNUf9",
+      "name": "vapi-voice-os",
+      "repo": null,
+      "state": "READY",
+      "deployment": "dpl_CeyNLwhiLEqYrU1sR8c3g8bgQDM2",
+      "venture": null,
+      "label": null
+    },
+    {
+      "id": "prj_RVE524PVLTEqtWrOqVkpH0sHAbRj",
+      "name": "worldwide-automotive",
+      "repo": "Worldwidebro/WorldwideAutomotive",
+      "state": "QUEUED",
+      "deployment": "dpl_7rMNWYUFoHZvKcJLvn3kLudoRnMN",
+      "commit": "bd48e8b16fbf64cf34680b62d7f4c3e03ca1fd9d",
+      "venture": "LT-027",
+      "label": "Worldwide Automotive"
+    },
+    {
+      "id": "prj_O48lxRpM4WFGxrlixpuvJ2aL4Bzb",
+      "name": "worldwide-gemology",
+      "repo": "Worldwidebro/WorldwideGemology",
+      "state": "READY",
+      "deployment": "dpl_GmQcRBpHWWkhgVcHuck6kAFkeZi6",
+      "commit": "5531bae098c22b903b9dd02dd14773843361f9f7",
+      "venture": "EC-119",
+      "label": "WorldwideGemology"
+    },
+    {
+      "id": "prj_QKHyV68RqUTGZpI1L1byDOHwlEa2",
+      "name": "worldwideagriculture",
+      "repo": "Worldwidebro/WorldwideAgriculture",
+      "state": "READY",
+      "deployment": "dpl_2xsYhhEknXP18Z4cp5JrXFWYpAyx",
+      "commit": "fca916403e841655c16a677bd9c6b72c24fdb600",
+      "venture": "EM-020",
+      "label": "Autonomous Farming Ai"
+    },
+    {
+      "id": "prj_IsvOi3wUDACYEahIwoJiUAsfvYJG",
+      "name": "worldwidebeautybar",
+      "repo": "Worldwidebro/WorldwideBeautyBar",
+      "state": "READY",
+      "deployment": "dpl_3s8GbAmQKXY1myhC6XkA5GV1x21r",
+      "commit": "7befca641fb1e88c47286c91ca5d16eca9ae1a8b",
+      "venture": "BW-001",
+      "label": "WorldwideBeautyBar"
+    },
+    {
+      "id": "prj_hGPkOH4fMIEqofnRF6EeEvYj5Du8",
+      "name": "worldwidebroamazon",
+      "repo": "Worldwidebro/worldwidebroamazon",
+      "state": "READY",
+      "deployment": "dpl_8V2rKLTcfL6NJyXXhkp3NRRFYnrv",
+      "commit": "157602347f19789a7d8acd28be1ce228d5ffff32",
+      "venture": "EC-115",
+      "label": "Worldwidebro Amazon Hub"
+    },
+    {
+      "id": "prj_vfiPOgCAz7b4Vx7TA53MtVTv7JaJ",
+      "name": "worldwidebrocallcenter",
+      "repo": "Worldwidebro/worldwidebrocallcenter",
+      "state": "READY",
+      "deployment": "dpl_8tDf9GJ5y19nePdpbHSbjfGgEX6b",
+      "commit": "5e029c04521d43319662fba494ddcf271ed2b09c",
+      "venture": "CC-001",
+      "label": "Worldwidebro Call Center"
+    },
+    {
+      "id": "prj_wc4QbM1eZelSNc68boQSqwkrDWAq",
+      "name": "worldwidebrodispatchsoftware",
+      "repo": "Worldwidebro/WorldwidebroDispatchSoftware",
+      "state": "READY",
+      "deployment": "dpl_Bkfd578iqJYRtB7RtVd8yW5Dd4jC",
+      "commit": "e2ce12f899a1ade18c05851bd9a68265a24ec6d6",
+      "venture": "LT-011",
+      "label": "Worldwidebro Dispatch Software"
+    },
+    {
+      "id": "prj_jXKjlIA6oIcUQnndEHf4dLAYoq1j",
+      "name": "worldwidebrogrowth",
+      "repo": "Worldwidebro/worldwidebroGrowth",
+      "state": "READY",
+      "deployment": "dpl_EXBoGbSmpV4WKg6C578aAAQBs1as",
+      "commit": "6e2f3544f4aca544a7de0c91e5e22aed630973f5",
+      "venture": "GROWTH-001",
+      "label": "Worldwidebro Growth"
+    },
+    {
+      "id": "prj_xoFZkZpRtB4XtAi5maBEWDbX8Ywb",
+      "name": "worldwidebromeetingassistant",
+      "repo": "Worldwidebro/WorldwidebroMeetingAssistant",
+      "state": "READY",
+      "deployment": "dpl_FKyLjfGvF3es3mhHnik7S38syzHh",
+      "commit": "3d438de4ce405d8858cddf0f638507718791d07c",
+      "venture": "OPS-007",
+      "label": "Worldwidebro Meeting Assistant"
+    },
+    {
+      "id": "prj_BtSttMgtR4i0hEykT6sNa7mZh2YU",
+      "name": "worldwidebromoving",
+      "repo": "Worldwidebro/WorldwidebroMoving",
+      "state": "READY",
+      "deployment": "dpl_3MbTf7ENr59Z62JsLrRuyJJPM2EF",
+      "commit": "8bded9edcb5a1976716de4d8cc4bb446a443274c",
+      "venture": "LT-019",
+      "label": "Worldwidebro Moving"
+    },
+    {
+      "id": "prj_Hfp8HOxV7il2i3BmcmyBVJAGVpAI",
+      "name": "worldwidebrooutbound",
+      "repo": "Worldwidebro/worldwidebrooutbound",
+      "state": "READY",
+      "deployment": "dpl_3YhyhJ8TAbBoaMFLqcWxaXKERq5Q",
+      "commit": "e9d8f1657ede20828bb724026587414c4c201f50",
+      "venture": "OUT-001",
+      "label": "Worldwidebro Outbound"
+    },
+    {
+      "id": "prj_QjWpDFD3eWWI4Yd98ImIGjqLayTE",
+      "name": "worldwidebrorealestate",
+      "repo": "Worldwidebro/worldwidebrorealestate",
+      "state": "READY",
+      "deployment": "dpl_8cxw94rJD7KSQPcGCDXsAtujyKcG",
+      "commit": "a966548751a9ca073560e51307b821e1ab51a346",
+      "venture": "RE-001",
+      "label": "Worldwidebro Real Estate"
+    },
+    {
+      "id": "prj_TXf72JzuLVqjk8dwb5mRJIcaxndt",
+      "name": "worldwidebrosoftware",
+      "repo": "Worldwidebro/worldwidebrosoftware",
+      "state": "READY",
+      "deployment": "dpl_5fY1vULyVSt79XcUH2Ae7SRcKSCQ",
+      "commit": "b5846eb63c14b910708e2844e9342861af2597b1",
+      "venture": "TECH-064",
+      "label": "Worldwidebro Software"
+    },
+    {
+      "id": "prj_vxbzGoLYi3Kgv0vh8HQxaXLo5Ir7",
+      "name": "worldwidebrostaffing",
+      "repo": "Worldwidebro/WorldwidebroStaffing",
+      "state": "READY",
+      "deployment": "dpl_E1fSgSy6ee25HuxBYUCMmnUVytcR",
+      "commit": "18c78cb7d7b0ee161bab69a8832b175c2568ab56",
+      "venture": "OPS-001",
+      "label": "Worldwidebro Staffing"
+    },
+    {
+      "id": "prj_djITxaO8feFyb1QQug8ok47uYEOn",
+      "name": "worldwidebrotiktokshop",
+      "repo": "Worldwidebro/worldwidebrotiktokshop",
+      "state": "READY",
+      "deployment": "dpl_A21xUGEZFfrZRB2gFXxzMaA67Vcf",
+      "commit": "89f968f2b18c2565ec468a6a2399d3f5dd55b577",
+      "venture": "EC-044",
+      "label": "Worldwidebro TikTok Shop Studio"
+    },
+    {
+      "id": "prj_Nvfi8x1ltTOnaYjopGMBPDSlPlJQ",
+      "name": "worldwidebrotrading",
+      "repo": "Worldwidebro/worldwidebrotrading",
+      "state": "READY",
+      "deployment": "dpl_2eWaD9A1z3PvheuvWGLLxRFMr4Xr",
+      "commit": "a63df18a7350e3460a74b853e31c4add461d3013",
+      "venture": "FIN-037",
+      "label": "Worldwidebro Trading"
+    },
+    {
+      "id": "prj_Un0R9i1Ad4OrLxT4XDPUQIQU8J68",
+      "name": "worldwidebrovex",
+      "repo": "Worldwidebro/WorldwidebroVex",
+      "state": "READY",
+      "deployment": "dpl_98UrsZj3tby9AA2uBcCu7HkHQTnU",
+      "commit": "9059baeb2fe1c5baebe6781f3f02bbd43faf7637",
+      "venture": null,
+      "label": "worldwidebrovex"
+    },
+    {
+      "id": "prj_vgmRGi8zo290zYT8zfNzAdKNcJYg",
+      "name": "worldwidebroyoutubenetwork",
+      "repo": "Worldwidebro/worldwidebroyoutubenetwork",
+      "state": "READY",
+      "deployment": "dpl_8SfP6vmemcxXG6dcHy2G4E3URVTt",
+      "commit": "107ef84f94f7a1f2437ea01140c174e402f418ed",
+      "venture": "MC-001",
+      "label": "Worldwidebro YouTube Channel Network"
+    },
+    {
+      "id": "prj_dOl6biJ2Uv6hKiBw2EF4ALk21soQ",
+      "name": "worldwidecannabisdelivery",
+      "repo": "Worldwidebro/WorldwidebroCannabisDelivery",
+      "state": "READY",
+      "deployment": "dpl_C7azJgotfY5STF3YxtfZS6JKJy9y",
+      "commit": "57006b551169c8f9bfc44809afafb6f2772e97a3",
+      "venture": "DELIV-713",
+      "label": "Roadrunner Cannabis Delivery"
+    },
+    {
+      "id": "prj_6EV6x29VvNQd2x9cEbGBnoHsmzY8",
+      "name": "worldwidecrowdfunding",
+      "repo": "Worldwidebro/Worldwidecrowdfunding",
+      "state": "READY",
+      "deployment": "dpl_GnpFQHSiyPHcUosx1cdAMaewcUUx",
+      "commit": "11ec816542bf0c733705747728b60ae8d338a2e2",
+      "venture": "FIN-024",
+      "label": "Worldwidebro Crowdfunding",
+      "review": "Reconcile legacy brief name with current repository"
+    },
+    {
+      "id": "prj_zOJbyM5BBkPiuzCqVQv6fYXAbqQj",
+      "name": "worldwidedata",
+      "repo": "Worldwidebro/WorldwideData",
+      "state": "READY",
+      "deployment": "dpl_2Tk2BFxK4urhEQQ4tRn6CUW1Zjjs",
+      "commit": "b942ea6aecfbe711cf6fcc29039cd04c0b79e630",
+      "venture": "TECH-065",
+      "label": "WorldwideData"
+    },
+    {
+      "id": "prj_nzaJh0YgQ5I61DsYrgwyKxGVEIfQ",
+      "name": "worldwideevents",
+      "repo": "Worldwidebro/WorldwideEvents",
+      "state": "READY",
+      "deployment": "dpl_G18We6GsVKAxLcUzZ4VL7dUKGZtk",
+      "commit": "17abd62252bff3b2e0dceeeb60f8cecfb6c663c9",
+      "venture": "COMM-001",
+      "label": "Luminary Worldwide Events"
+    },
+    {
+      "id": "prj_0OKuSbUU7d1ueHXmOGNWIQipatqW",
+      "name": "worldwideinsurance",
+      "repo": "Worldwidebro/WorldwideInsurance",
+      "state": "READY",
+      "deployment": "dpl_9xS6jjjZqaWsZAkovkzkJsotpmM8",
+      "commit": "f26d1eff26a8ded764bf891242a2fd1a64016c2e",
+      "venture": "PS-012",
+      "label": "WorldwideInsurance"
+    },
+    {
+      "id": "prj_llKffhEPz2sziZ8Jc91gVdoT8spf",
+      "name": "worldwideshield",
+      "repo": "Worldwidebro/WorldwideShield",
+      "state": "READY",
+      "deployment": "dpl_AkuJFgjrHMQv4siZHD2goskibS62",
+      "commit": "487ea71d338cd06cb8419d642c0757f132792729",
+      "venture": "TECH-040",
+      "label": "Cybersecurity Shield"
+    },
+    {
+      "id": "prj_oIVT3wjsOscs1QuAltXdTShNbxiD",
+      "name": "worldwidetaxagency",
+      "repo": "Worldwidebro/WorldwideTaxagency",
+      "state": "READY",
+      "deployment": "dpl_E6jzt1E1kK3y1aD9vYpJUb5p1CUe",
+      "commit": "12e7dbecd8f731afdbcfbef1b0a7c9f8b72c748b",
+      "venture": "FIN-006",
+      "label": "Worldwide Tax Agency",
+      "review": "Reconcile legacy brief name with current repository"
+    }
+  ]
+}

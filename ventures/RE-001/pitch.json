@@ -3,10 +3,10 @@
   "name": "Worldwidebro Real Estate",
   "source": "priority.json",
   "identity": "unconfirmed",
-  "audience": "",
-  "problem": "",
-  "offer": "",
+  "audience": "Property owner",
+  "problem": "Where do qualified property inquiries lose momentum?",
+  "offer": "Walk through intake, qualification and appointment routing for one property.",
   "proof": [],
-  "ask": "",
+  "ask": "Select a sample property and agree on follow-up ownership.",
   "feedback": []
 }

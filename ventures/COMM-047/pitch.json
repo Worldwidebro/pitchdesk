@@ -3,10 +3,10 @@
   "name": "WorldwideFitness",
   "source": "priority.json",
   "identity": "unconfirmed",
-  "audience": "",
-  "problem": "",
-  "offer": "",
+  "audience": "Community program director",
+  "problem": "Which barriers limit participation in local fitness sessions?",
+  "offer": "Design one introductory session with registration and attendance tracking.",
   "proof": [],
-  "ask": "",
+  "ask": "Identify a venue and review participation requirements.",
   "feedback": []
 }

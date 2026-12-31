@@ -3,10 +3,10 @@
   "name": "Worldwidebro Call Center",
   "source": "priority.json",
   "identity": "unconfirmed",
-  "audience": "",
-  "problem": "",
-  "offer": "",
+  "audience": "Customer support director",
+  "problem": "Which incoming calls are missed or left unresolved?",
+  "offer": "Model a limited inbound queue with scripted triage and escalation.",
   "proof": [],
-  "ask": "",
+  "ask": "Review anonymized call volumes and define coverage hours.",
   "feedback": []
 }

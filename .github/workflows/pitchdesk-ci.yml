@@ -16,5 +16,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node --import tsx --test tests/*.test.ts tests/*.test.mjs
+      - run: node scripts/readiness.mjs --check
       - run: npm run lint
       - run: npm run build

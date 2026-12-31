@@ -11,9 +11,9 @@ const list = () => fs.readdirSync('ventures',{withFileTypes:true}).filter(d=>d.i
 export function validate(rows){
   const ids=new Set()
   for(const {id,name} of rows){
-    assert(/^[A-Z][A-Z0-9-]{1,60}$/.test(id) && !ids.has(id),'Invalid or duplicate identity '+id)
+    assert(/^[A-Z][A-Za-z0-9-]{1,60}$/.test(id) && !ids.has(id.toLowerCase()),'Invalid or duplicate identity '+id)
     assert(typeof name==='string' && name.trim() && !/[\r\n]/.test(name))
-    ids.add(id)
+    ids.add(id.toLowerCase())
   }
 }
 export function sync(rows,source){
@@ -39,7 +39,7 @@ export function report(){
   const rows=list().map(id=>{const p=read(file(id));assert.equal(p.id,id);return p})
   validate(rows)
   const clean=s=>s.replace(/[|<>()\[\]\\]/g,' ')
-  return ['# Internal pitch library','','Run `node scripts/pitches.mjs draft OPS-001 enterprise` to preview a draft.',
+  return ['# Internal pitch library','','[Vercel preparation queue](READINESS.md)','','Run `node scripts/pitches.mjs draft OPS-001 enterprise` to preview a draft.',
     'Folders · '+rows.length+' / Confirmed identities · '+rows.filter(p=>p.identity==='confirmed').length+' / Reviewed deck content requires separate approval.',
     '','| Venture | Identity | Brief | Evidence records | Feedback |','|---|---|---|---|---|',
     ...rows.map(p=>'| ['+p.id+' · '+clean(p.name)+']('+p.id+'/pitch.json) | '+p.identity+' | '+([p.offer,p.problem,p.ask].every(Boolean)?'Draft':'Incomplete')+' | '+p.proof.length+' | '+p.feedback.length+' |')].join('\n')+'\n'

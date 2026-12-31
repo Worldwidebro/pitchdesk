@@ -32,3 +32,25 @@ test('preserve edits, reject name changes and deduplicate feedback',()=>{
     assert.equal(read('ventures/AA-1/pitch.json').feedback.length,1)
   }finally{process.chdir(root);fs.rmSync(tmp,{recursive:true})}
 })
+
+import {stage,build} from '../scripts/readiness.mjs'
+test('readiness requires evidence beyond deployment',()=>{
+  const row={repo:'org/project',venture:'A-1',state:'READY'}
+  const p={audience:'a',offer:'b',problem:'c',ask:'d',proof:[]}
+  assert.equal(stage(row,p),'Collect proof')
+  assert.equal(stage({...row,review:'conflict'},p),'Review identity')
+  assert.equal(stage({...row,state:'ERROR'},p),'Check deployment')
+  assert.equal(stage({...row,repo:null},p),'Find repository')
+  assert.equal(stage({...row,venture:null},p),'Resolve identity')
+  p.proof.push({claim:'example',date:'2026-12-30',source:'fixture'})
+  assert.equal(stage(row,p),'Review evidence')
+})
+test('Vercel inventory requires complete unique projects and linked briefs',()=>{
+  const data=read('registries/vercel-projects.json')
+  assert.equal(build(data),fs.readFileSync('ventures/READINESS.md','utf8'))
+  assert.throws(()=>build({...data,projects:data.projects.slice(1)}))
+  const projects=[...data.projects]
+  projects[1]=projects[0]
+  assert.throws(()=>build({...data,projects}))
+  assert.throws(()=>validate([{id:'AB-01-Test',name:'a'},{id:'AB-01-TEST',name:'b'}]))
+})
